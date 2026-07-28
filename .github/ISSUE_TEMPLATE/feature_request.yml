@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest something you'd like Scenaristo to do
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the workflow or problem, not just the feature
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you want Scenaristo to do instead?
+    validations:
+      required: false
+  - type: dropdown
+    id: would-pay
+    attributes:
+      label: Would you pay for this feature specifically?
+      description: Honest answer helps decide what to build next. This is not a commitment on either side.
+      options:
+        - "Yes"
+        - "Maybe, depends on price"
+        - "No, this should be free"
+        - Not sure
+    validations:
+      required: false

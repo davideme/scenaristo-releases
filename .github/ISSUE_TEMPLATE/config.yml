@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & help
+    url: https://github.com/davideme/scenaristo-releases/discussions/categories/q-a
+    about: Ask how to do something, or get help with an install issue
+  - name: General discussion & ideas
+    url: https://github.com/davideme/scenaristo-releases/discussions
+    about: Talk about workflows, share feedback, or propose ideas before filing a formal request
+  - name: Support Scenaristo's development
+    url: https://ko-fi.com/davideme
+    about: Tips and sponsorships, no perks, nothing gated
+  - name: Contact
+    url: mailto:hello@scenaristo.com
+    about: Anything else
